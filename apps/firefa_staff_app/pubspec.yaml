@@ -1,0 +1,23 @@
+name: firefa_staff_app
+description: "FIREFA Staff App for day-to-day outlet workflows."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+  geolocator: ^14.0.2
+  image_picker: ^1.1.2
+  http: ^1.4.0
+  shared_preferences: ^2.5.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true

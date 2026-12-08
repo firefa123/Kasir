@@ -1,0 +1,16 @@
+# Local environment secrets
+.env
+.env.*
+!.env.example
+backend/.env
+backend/.env.*
+
+# Node backend generated files
+backend/node_modules/
+backend/dist/
+backend/coverage/
+*.log
+# Database backups (never commit customer/business data)
+backups/
+backend/backups/
+*.dump
