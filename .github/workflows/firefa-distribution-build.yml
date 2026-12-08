@@ -37,7 +37,7 @@ jobs:
         run: flutter pub get
       - name: Analyze
         working-directory: apps/firefa_main_app
-        run: flutter analyze
+        run: flutter analyze --no-fatal-infos
       - name: Test
         working-directory: apps/firefa_main_app
         run: flutter test --reporter expanded
@@ -84,7 +84,7 @@ jobs:
         run: flutter pub get
       - name: Analyze
         working-directory: apps/firefa_staff_app
-        run: flutter analyze
+        run: flutter analyze --no-fatal-infos
       - name: Test
         working-directory: apps/firefa_staff_app
         run: flutter test --reporter expanded

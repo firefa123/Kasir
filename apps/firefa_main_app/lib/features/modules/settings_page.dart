@@ -206,9 +206,9 @@ class _SettingsPageState extends State<SettingsPage> {
                   'Belum tersinkronisasi cloud atau printer fisik.',
                   style: TextStyle(color: muted, fontSize: 12)),
               const SizedBox(height: 18),
-              const ConstrainedBox(
-                constraints: BoxConstraints(maxWidth: 760),
-                child: FirefaBrandingCard(),
+              ConstrainedBox(
+                constraints: const BoxConstraints(maxWidth: 760),
+                child: const FirefaBrandingCard(),
               ),
               const SizedBox(height: 16),
               ConstrainedBox(

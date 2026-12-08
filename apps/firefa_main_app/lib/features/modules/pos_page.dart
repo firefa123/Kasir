@@ -734,10 +734,10 @@ class _PosPageState extends State<PosPage> {
             ),
             OutlinedButton.icon(
               onPressed: () async {
+                final messenger = ScaffoldMessenger.of(dialogContext);
                 final printer = FirefaPrinterStore.instance;
                 await printer.initialize();
                 final config = printer.configFor(FirefaPrinterRole.cashier, outletId: sourceOutlet);
-                final messenger = ScaffoldMessenger.of(context);
                 if (!config.enabled || config.target.trim().isEmpty) {
                   messenger.showSnackBar(const SnackBar(content: Text('Printer kasir belum diatur. Buka menu Printer untuk memilih printer Bluetooth.')));
                   return;
